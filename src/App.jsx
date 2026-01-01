@@ -1,6 +1,6 @@
 import React from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
-import UserLogin from "./component/Userlogin";
+import UserLogin from "./component/UserLogin";
 import ForgotPassword from "./component/ForgotPass";
 import Dashboard from "./component/Dashboard";
 import ProtectedRoute from "./component/ProtectedRoute";
