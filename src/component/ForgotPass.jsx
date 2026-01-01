@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import forgotback from "../assets/forgot.webp";
 import  "./Forgot.css";
 
-const ForgetPassword = () => {
+const ForgotPassword = () => {
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
 
@@ -84,4 +84,4 @@ const ForgetPassword = () => {
   );
 };
 
-export default ForgetPassword;
+export default ForgotPassword;
